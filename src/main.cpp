@@ -231,7 +231,7 @@ std::array<std::tuple<int, int, size_t>, 31> startpos_starts = {
 		{164415, 1695, 3},	// deadlocked
 		{103, 3825, 4},		// tokyo nights
 		{38835, 6375, 5},		// zone of thunder v2
-		{98295, 6675, 6},		// pagoda
+		{98360, 6706, 6},		// pagoda
 		{157005, 7875, 7},	// summit
 		{75, 7155, 8},		// shiawase vip
 		{76969, 7875, 9},		// idolize
@@ -342,7 +342,7 @@ class $modify(OMAPercentage, PlayLayer) {
 			auto dx = std::get<0>(p) - x;
 			auto dy = std::get<1>(p) - y;
 			auto d = (dx * dx) + (dy * dy);
-			if (d < 10000) {
+			if (d < 50000) {
 				return std::get<2>(p);
 			}
 
